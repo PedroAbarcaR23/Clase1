@@ -1,0 +1,23 @@
+PRESENTACIÓN — CLASE 1
+II-0603 Sistemas Automatizados de Manufactura
+
+Para comenzar:
+1. Abra index.html en un navegador moderno.
+2. Presione F para entrar en pantalla completa.
+3. Use las flechas izquierda y derecha para navegar.
+
+Controles:
+- Flecha derecha, espacio o Enter: avanzar.
+- Flecha izquierda o Retroceso: regresar.
+- O: abrir o cerrar la vista general.
+- F: activar o desactivar la pantalla completa.
+- Inicio / Fin: ir a la primera o última filmina.
+
+Para imprimir o guardar como PDF:
+- Use la opción Imprimir del navegador.
+- Seleccione orientación horizontal y active los gráficos de fondo.
+
+Archivos:
+- index.html: contenido de la presentación.
+- styles.css: diseño visual.
+- script.js: navegación y controles.

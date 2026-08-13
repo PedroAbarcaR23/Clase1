@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a2b">
+  <title>Clase 1 | II-0603 Sistemas Automatizados de Manufactura</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="deck" id="deck" aria-live="polite">
+
+    <section class="slide slide--hero is-active" data-title="Apertura">
+      <div class="ambient-grid"></div>
+      <div class="hero-mark" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="eyebrow">UNIVERSIDAD DE COSTA RICA · INGENIERÍA INDUSTRIAL</div>
+      <div class="hero-copy">
+        <p class="kicker">II-0603</p>
+        <h1>Sistemas Automatizados<br>de Manufactura</h1>
+        <p class="hero-subtitle">Clase 1 · Fundamentos eléctricos para construir sistemas que perciben, deciden y actúan</p>
+      </div>
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit orbit--one"></div>
+        <div class="orbit orbit--two"></div>
+        <div class="robot-core"><span></span></div>
+      </div>
+      <footer class="slide-footer"><span>Pedro Abarca</span><span>2026</span></footer>
+    </section>
+
+    <section class="slide slide--profile" data-title="Profesor">
+      <div class="section-number">01</div>
+      <div class="profile-layout">
+        <div>
+          <p class="eyebrow">PROFESOR</p>
+          <h2>Pedro Abarca</h2>
+          <p class="profile-lead">Ingeniería, manufactura y robótica vistas como un mismo sistema.</p>
+          <div class="credentials">
+            <div><span class="credential-icon">EM</span><p><strong>Electromecánico</strong><br>Base técnica de los sistemas físicos</p></div>
+            <div><span class="credential-icon">II</span><p><strong>Ingeniero Industrial</strong><br>Procesos, productividad e integración</p></div>
+            <div><span class="credential-icon">R</span><p><strong>Investigador en robótica</strong><br>Automatización aplicada</p></div>
+          </div>
+        </div>
+        <aside class="contact-panel">
+          <div class="avatar" aria-hidden="true">PA</div>
+          <p class="contact-label">Contacto</p>
+          <a href="mailto:pedro.abarcarios@ucr.ac.cr">pedro.abarcarios@ucr.ac.cr</a>
+          <a href="tel:+50684196913">(+506) 8419-6913</a>
+          <div class="contact-line"></div>
+          <p>La curiosidad técnica será nuestra herramienta principal.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="slide slide--chapter" data-title="Información general">
+      <div class="chapter-lines" aria-hidden="true"></div>
+      <p class="eyebrow">ANTES DE COMENZAR</p>
+      <h2>Información general<br>del curso</h2>
+      <p class="chapter-caption">Cronograma · metodología · evaluación · proyectos</p>
+    </section>
+
+    <section class="slide" data-title="Ruta de aprendizaje">
+      <div class="section-number">02</div>
+      <p class="eyebrow">NUESTRA RUTA</p>
+      <h2>Un sistema automatizado conecta cuatro mundos</h2>
+      <div class="flow-track">
+        <article class="flow-step flow-step--energy">
+          <span class="flow-index">1</span>
+          <div class="flow-symbol">⚡</div>
+          <h3>Energía</h3>
+          <p>Alimenta el sistema</p>
+        </article>
+        <div class="flow-arrow">→</div>
+        <article class="flow-step">
+          <span class="flow-index">2</span>
+          <div class="flow-symbol">◉</div>
+          <h3>Sensores</h3>
+          <p>Observan el proceso</p>
+        </article>
+        <div class="flow-arrow">→</div>
+        <article class="flow-step">
+          <span class="flow-index">3</span>
+          <div class="flow-symbol">⌁</div>
+          <h3>Control</h3>
+          <p>Toma decisiones</p>
+        </article>
+        <div class="flow-arrow">→</div>
+        <article class="flow-step flow-step--action">
+          <span class="flow-index">4</span>
+          <div class="flow-symbol">↻</div>
+          <h3>Actuadores</h3>
+          <p>Transforman el mundo</p>
+        </article>
+      </div>
+      <p class="takeaway">Hoy construiremos la base: comprender la energía antes de intentar controlarla.</p>
+    </section>
+
+    <section class="slide slide--dark" data-title="Tres magnitudes">
+      <p class="eyebrow">FUNDAMENTO 1</p>
+      <h2>Tres magnitudes explican qué ocurre en un circuito</h2>
+      <div class="quantity-stage">
+        <article class="quantity quantity--voltage">
+          <div class="quantity-letter">V</div>
+          <h3>Voltaje</h3>
+          <p>La diferencia de potencial que impulsa las cargas.</p>
+          <span>Se mide en voltios · V</span>
+        </article>
+        <article class="quantity quantity--current">
+          <div class="quantity-letter">I</div>
+          <h3>Corriente</h3>
+          <p>El flujo de carga eléctrica que atraviesa el circuito.</p>
+          <span>Se mide en amperios · A</span>
+        </article>
+        <article class="quantity quantity--resistance">
+          <div class="quantity-letter">R</div>
+          <h3>Resistencia</h3>
+          <p>La oposición que encuentra la corriente al circular.</p>
+          <span>Se mide en ohmios · Ω</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Analogía hidráulica">
+      <p class="eyebrow">UNA FORMA DE IMAGINARLO</p>
+      <h2>La electricidad se puede visualizar como agua en una tubería</h2>
+      <div class="water-analogy">
+        <div class="tank">
+          <div class="water"></div>
+          <span>Presión</span>
+          <strong>Voltaje</strong>
+        </div>
+        <div class="pipe pipe--wide"><span class="moving-dot dot-1"></span><span class="moving-dot dot-2"></span></div>
+        <div class="valve"><span></span></div>
+        <div class="pipe pipe--narrow"><span class="moving-dot dot-3"></span></div>
+        <div class="flow-label"><strong>Corriente</strong><span>cantidad de agua que fluye</span></div>
+        <div class="restriction-label"><strong>Resistencia</strong><span>estrecha el paso</span></div>
+      </div>
+      <div class="analogy-warning"><strong>Importante:</strong> es una analogía para desarrollar intuición; las cargas eléctricas no son literalmente agua.</div>
+    </section>
+
+    <section class="slide slide--formula" data-title="Ley de Ohm">
+      <div class="formula-copy">
+        <p class="eyebrow">FUNDAMENTO 2</p>
+        <h2>La Ley de Ohm conecta voltaje, corriente y resistencia</h2>
+        <p>Si conocemos dos magnitudes, podemos calcular la tercera.</p>
+        <div class="formula-variants"><span>I = V ÷ R</span><span>R = V ÷ I</span></div>
+      </div>
+      <div class="formula-visual">
+        <div class="formula-main"><span>V</span><b>=</b><span>I</span><b>×</b><span>R</span></div>
+        <div class="ohm-wheel" aria-label="Triángulo de la Ley de Ohm">
+          <div class="ohm-v">V</div>
+          <div class="ohm-i">I</div>
+          <div class="ohm-r">R</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Ejemplo Ley de Ohm">
+      <p class="eyebrow">PENSEMOS JUNTOS</p>
+      <h2>¿Qué resistencia limita la corriente de un LED?</h2>
+      <div class="example-layout">
+        <div class="circuit-demo" aria-label="Circuito de batería, resistencia y LED">
+          <div class="battery"><span>5 V</span></div>
+          <div class="wire wire--top"></div>
+          <div class="resistor"><i></i><i></i><i></i><i></i></div>
+          <div class="led"><span></span></div>
+          <div class="wire wire--bottom"></div>
+          <div class="current-arrow">10 mA →</div>
+        </div>
+        <div class="calculation">
+          <p>Fuente: <strong>5 V</strong></p>
+          <p>Caída del LED: <strong>2 V</strong></p>
+          <p>Corriente objetivo: <strong>10 mA = 0,010 A</strong></p>
+          <div class="calc-line">R = <span>(5 − 2) V</span> ÷ 0,010 A</div>
+          <div class="answer">R = 300 Ω</div>
+          <small>En la práctica elegimos un valor comercial cercano, por ejemplo 330 Ω.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide--dark" data-title="Potencia">
+      <p class="eyebrow">FUNDAMENTO 3</p>
+      <div class="power-layout">
+        <div>
+          <h2>La potencia indica qué tan rápido se transforma la energía</h2>
+          <div class="formula-main formula-main--small"><span>P</span><b>=</b><span>V</span><b>×</b><span>I</span></div>
+          <p class="power-unit">Se mide en vatios · W</p>
+        </div>
+        <div class="heat-meter">
+          <div class="heat-scale"><span>más potencia</span><span>más calor</span></div>
+          <div class="heat-bulb"></div>
+          <p>Los componentes tienen límites. Superarlos puede calentarlos y dañarlos.</p>
+        </div>
+      </div>
+      <p class="takeaway takeaway--dark">Diseñar no es solo lograr que funcione: también es asegurar que funcione sin exceder sus límites.</p>
+    </section>
+
+    <section class="slide" data-title="Circuito completo">
+      <p class="eyebrow">FUNDAMENTO 4</p>
+      <h2>La corriente necesita un camino cerrado</h2>
+      <div class="loop-circuit">
+        <div class="loop-source"><span>+</span><strong>Fuente</strong><span>−</span></div>
+        <div class="loop-load"><div class="lamp-rays"></div><span>✦</span><strong>Carga</strong></div>
+        <div class="loop-switch is-closed"><span></span><strong>Interruptor cerrado</strong></div>
+        <div class="loop-path loop-path--top"><i></i></div>
+        <div class="loop-path loop-path--right"><i></i></div>
+        <div class="loop-path loop-path--bottom"><i></i></div>
+        <div class="loop-path loop-path--left"><i></i></div>
+      </div>
+      <div class="open-closed">
+        <p><strong>Circuito cerrado</strong> → existe continuidad y puede circular corriente.</p>
+        <p><strong>Circuito abierto</strong> → el camino está interrumpido.</p>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Serie y paralelo">
+      <p class="eyebrow">DOS FORMAS DE CONECTAR</p>
+      <h2>Serie comparte la corriente; paralelo comparte el voltaje</h2>
+      <div class="comparison">
+        <article>
+          <h3>Serie</h3>
+          <div class="mini-circuit mini-circuit--series">
+            <div class="mini-source">V</div><div class="mini-wire"></div><div class="mini-load">R₁</div><div class="mini-wire"></div><div class="mini-load">R₂</div>
+          </div>
+          <ul>
+            <li>Un solo camino</li>
+            <li>La misma corriente pasa por todos</li>
+            <li>Las resistencias se suman</li>
+          </ul>
+          <div class="compare-formula">R<sub>T</sub> = R₁ + R₂ + …</div>
+        </article>
+        <div class="versus">VS</div>
+        <article>
+          <h3>Paralelo</h3>
+          <div class="mini-circuit mini-circuit--parallel">
+            <div class="mini-source">V</div><div class="branch"><div><span>R₁</span></div><div><span>R₂</span></div></div>
+          </div>
+          <ul>
+            <li>Varios caminos</li>
+            <li>El mismo voltaje en cada rama</li>
+            <li>La corriente se divide</li>
+          </ul>
+          <div class="compare-formula">I<sub>T</sub> = I₁ + I₂ + …</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="slide slide--components" data-title="Componentes">
+      <p class="eyebrow">VOCABULARIO DEL HARDWARE</p>
+      <h2>Cada componente cumple una función específica</h2>
+      <div class="component-grid">
+        <article><div class="component-art resistor-art"><i></i><i></i><i></i></div><h3>Resistencia</h3><p>Limita corriente</p></article>
+        <article><div class="component-art led-art"><i></i></div><h3>LED</h3><p>Emite luz</p></article>
+        <article><div class="component-art button-art"><i></i></div><h3>Pulsador</h3><p>Abre o cierra</p></article>
+        <article><div class="component-art capacitor-art"><i></i><i></i></div><h3>Capacitor</h3><p>Almacena carga</p></article>
+        <article><div class="component-art transistor-art"><i></i><i></i><i></i></div><h3>Transistor</h3><p>Conmuta o amplifica</p></article>
+        <article><div class="component-art motor-art"><span>M</span></div><h3>Motor</h3><p>Produce movimiento</p></article>
+        <article><div class="component-art sensor-art"><span>)))</span></div><h3>Sensor</h3><p>Mide el entorno</p></article>
+        <article><div class="component-art controller-art"><span>µC</span></div><h3>Controlador</h3><p>Procesa y decide</p></article>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Multímetro">
+      <p class="eyebrow">MEDIR ANTES DE SUPONER</p>
+      <h2>El multímetro convierte preguntas en evidencia</h2>
+      <div class="meter-layout">
+        <div class="multimeter" aria-label="Ilustración de multímetro">
+          <div class="meter-screen">5.00 <small>V</small></div>
+          <div class="meter-dial"><span>V</span><span>Ω</span><span>A</span></div>
+          <div class="meter-port meter-port--black"></div>
+          <div class="meter-port meter-port--red"></div>
+          <div class="probe probe--black"></div>
+          <div class="probe probe--red"></div>
+        </div>
+        <div class="meter-rules">
+          <div><span>V</span><p><strong>Voltaje</strong><br>Se mide en paralelo.</p></div>
+          <div><span>A</span><p><strong>Corriente</strong><br>Se mide en serie.</p></div>
+          <div><span>Ω</span><p><strong>Resistencia</strong><br>Se mide sin energía.</p></div>
+          <div><span>⌁</span><p><strong>Continuidad</strong><br>Comprueba si existe camino.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide--signal" data-title="Señales">
+      <p class="eyebrow">DEL MUNDO FÍSICO AL CONTROL</p>
+      <h2>Las señales pueden ser digitales o analógicas</h2>
+      <div class="signal-comparison">
+        <article>
+          <div class="signal-graph digital-graph"><span></span></div>
+          <h3>Digital</h3>
+          <p>Dos estados definidos</p>
+          <div class="signal-tags"><span>0 / 1</span><span>LOW / HIGH</span><span>apagado / encendido</span></div>
+        </article>
+        <article>
+          <div class="signal-graph analog-graph"><span></span></div>
+          <h3>Analógica</h3>
+          <p>Muchos valores dentro de un rango</p>
+          <div class="signal-tags"><span>temperatura</span><span>luz</span><span>distancia</span></div>
+        </article>
+      </div>
+      <div class="pwm-note"><strong>PWM:</strong> una señal digital que alterna rápidamente para controlar valores promedio, como brillo o velocidad.</div>
+    </section>
+
+    <section class="slide slide--system" data-title="Sistema automatizado">
+      <p class="eyebrow">LA IDEA CENTRAL DEL CURSO</p>
+      <h2>Un sistema automatizado repite este ciclo</h2>
+      <div class="automation-loop">
+        <article class="auto-node auto-node--sense"><span>01</span><div>◉</div><h3>Percibir</h3><p>El sensor mide</p></article>
+        <div class="auto-connector connector-1">→</div>
+        <article class="auto-node auto-node--decide"><span>02</span><div>⌁</div><h3>Decidir</h3><p>El controlador evalúa</p></article>
+        <div class="auto-connector connector-2">→</div>
+        <article class="auto-node auto-node--act"><span>03</span><div>↻</div><h3>Actuar</h3><p>El actuador responde</p></article>
+        <div class="feedback-arrow">RETROALIMENTACIÓN ↺</div>
+      </div>
+      <p class="system-example">Ejemplo: sensor detecta una pieza → controlador verifica posición → motor mueve la banda.</p>
+    </section>
+
+    <section class="slide slide--safety" data-title="Seguridad">
+      <p class="eyebrow">SEGURIDAD PRIMERO</p>
+      <h2>Cinco hábitos evitan la mayoría de los errores</h2>
+      <div class="safety-list">
+        <article><span>01</span><p>Desconectar la alimentación antes de modificar un circuito.</p></article>
+        <article><span>02</span><p>Revisar voltaje, polaridad y conexiones antes de energizar.</p></article>
+        <article><span>03</span><p>Nunca unir directamente <strong>VCC</strong> con <strong>GND</strong>.</p></article>
+        <article><span>04</span><p>No conectar un LED sin resistencia limitadora.</p></article>
+        <article><span>05</span><p>No alimentar motores directamente desde un pin de control.</p></article>
+      </div>
+      <div class="safety-banner">PENSAR → REVISAR → MEDIR → ENERGIZAR</div>
+    </section>
+
+    <section class="slide" data-title="Comprobación">
+      <p class="eyebrow">COMPROBACIÓN RÁPIDA</p>
+      <h2>¿Podemos explicar estas cuatro situaciones?</h2>
+      <div class="question-grid">
+        <article><span>1</span><p>¿Qué sucede con la corriente si aumenta la resistencia y el voltaje no cambia?</p></article>
+        <article><span>2</span><p>¿Por qué un LED necesita una resistencia?</p></article>
+        <article><span>3</span><p>¿Cómo se conecta el multímetro para medir voltaje?</p></article>
+        <article><span>4</span><p>¿Cuál es la diferencia entre un sensor y un actuador?</p></article>
+      </div>
+      <p class="discussion-cue">Primero piensa individualmente · luego conversa con una persona cercana</p>
+    </section>
+
+    <section class="slide slide--closing" data-title="Cierre">
+      <div class="closing-symbol">⌁</div>
+      <p class="eyebrow">IDEA PARA LLEVARNOS</p>
+      <h2>Automatizar es convertir energía e información en una acción confiable.</h2>
+      <div class="closing-equation"><span>medir</span><b>+</b><span>decidir</span><b>+</b><span>actuar</span></div>
+      <p class="closing-next">Siguiente paso: llevar estos conceptos del diagrama al circuito real.</p>
+    </section>
+
+  </main>
+
+  <div class="controls" aria-label="Controles de la presentación">
+    <button id="prevBtn" type="button" aria-label="Diapositiva anterior">←</button>
+    <div class="counter"><span id="currentSlide">01</span><i></i><span id="totalSlides">18</span></div>
+    <button id="nextBtn" type="button" aria-label="Diapositiva siguiente">→</button>
+    <button id="overviewBtn" class="overview-btn" type="button" aria-label="Vista general">▦</button>
+    <button id="fullscreenBtn" type="button" aria-label="Pantalla completa">⛶</button>
+  </div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <div class="hint" id="hint">Use ← → para navegar · F para pantalla completa · O para vista general</div>
+  <div class="overview" id="overview" aria-hidden="true"><div class="overview-grid" id="overviewGrid"></div></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
